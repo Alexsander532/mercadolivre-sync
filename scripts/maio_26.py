@@ -7,6 +7,8 @@ import os
 import schedule  # Adiciona o schedule
 from dotenv import load_dotenv  # Para carregar variáveis de ambiente
 
+import utils.transport
+import utils.session
 # Carregar variáveis de ambiente do arquivo .env (se existir)
 load_dotenv()
 
